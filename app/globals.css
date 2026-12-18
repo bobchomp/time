@@ -71,3 +71,12 @@ body {
   font-size: clamp(1rem, 2.5vw, 1.5rem);
   color: var(--muted);
 }
+
+.label {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
